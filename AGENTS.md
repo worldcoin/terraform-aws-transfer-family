@@ -20,9 +20,10 @@
 
 ## Review feedback
 
-- Give every Copilot finding a recorded disposition, including inline comments and findings that appear only in a review summary. Apply the smallest correct fix and re-run affected checks, or reply with an evidence-backed explanation grounded in the current diff, exact dependency contract, test output, or authoritative documentation.
+- Follow the target branch's required checks and approvals, including any required AI review check. Codex is an option for advisory review when available. Continue with the required checks and approvals if the author lacks a Copilot seat or advisory review is unavailable.
+- Give every AI review finding a recorded disposition, including inline comments and findings that appear only in a review summary. Apply the smallest correct fix and re-run affected checks, or reply with an evidence-backed explanation grounded in the current diff, exact dependency contract, test output, or authoritative documentation.
 - Do not silently ignore repeated, outdated, or low-severity findings. Link duplicates to the existing disposition. Resolve a thread only after the disposition is recorded and justified, when permissions allow.
-- After material fixes, inspect all review threads and summaries again and request Copilot re-review. Report unresolved merge-blocking findings and required failed or pending checks as blockers; record lower-severity residual findings with their dispositions. Do not infer resolution from silence or a bot approval.
+- After material fixes, inspect all review threads and summaries again and verify required checks and approvals against the latest commit. Report unresolved merge-blocking findings and required failed or pending checks as blockers; record lower-severity residual findings with their dispositions. Do not infer resolution from silence or a bot approval.
 
 ## Pull request authoring and AI disclosure
 
